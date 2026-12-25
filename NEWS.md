@@ -1,4 +1,4 @@
-# ggsegSchaefer 2.0.4
+# ggsegSchaefer 3.0.0
 
 * All `schaefer7_*` and `schaefer17_*` parcellations are rebuilt with the
   current ggseg.extra pipeline as S7 `ggseg_atlas` objects; `region` now
