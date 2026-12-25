@@ -112,7 +112,9 @@ for (net in networks) {
       skip_existing = TRUE,
       cleanup = FALSE
     ) |>
-      atlas_region_contextual("Background", "label")
+      atlas_region_contextual("Background", "label") |>
+      atlas_polish(keep = 0.4, pattern = context_pattern) |>
+      atlas_polish(keep = 0.1, exclude = context_pattern)
 
     assign(atlas_name, atlas_raw)
     all_atlases[[atlas_name]] <- atlas_raw
