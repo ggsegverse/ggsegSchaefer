@@ -109,11 +109,12 @@ for (net in networks) {
       input_annot = annot_files,
       atlas_name = atlas_name,
       output_dir = file.path("data-raw", atlas_name),
-      tolerance = 0,
       skip_existing = TRUE,
       cleanup = FALSE
     ) |>
-      atlas_region_contextual("Background", "label")
+      atlas_region_contextual("Background", "label") |>
+      atlas_polish(keep = 0.4, pattern = context_pattern) |>
+      atlas_polish(keep = 0.1, exclude = context_pattern)
 
     assign(atlas_name, atlas_raw)
     all_atlases[[atlas_name]] <- atlas_raw
