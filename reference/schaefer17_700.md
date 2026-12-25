@@ -79,22 +79,33 @@ schaefer17_700()
 #> Type: cortical
 #> Regions: 700
 #> Hemispheres: left, right
-#> Views: inferior, lateral, superior, medial
+#> Views: inferior, lateral, medial, superior
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
 #>    hemi                          region                              label
-#> 1  left 17Networks_LH_VisCent_Striate_1 lh_17Networks_LH_VisCent_Striate_1
-#> 2  left 17Networks_LH_VisCent_Striate_2 lh_17Networks_LH_VisCent_Striate_2
-#> 3  left 17Networks_LH_VisCent_Striate_3 lh_17Networks_LH_VisCent_Striate_3
-#> 4  left 17Networks_LH_VisCent_Striate_4 lh_17Networks_LH_VisCent_Striate_4
-#> 5  left   17Networks_LH_VisCent_ExStr_1   lh_17Networks_LH_VisCent_ExStr_1
-#> 6  left   17Networks_LH_VisCent_ExStr_2   lh_17Networks_LH_VisCent_ExStr_2
-#> 7  left   17Networks_LH_VisCent_ExStr_3   lh_17Networks_LH_VisCent_ExStr_3
-#> 8  left   17Networks_LH_VisCent_ExStr_4   lh_17Networks_LH_VisCent_ExStr_4
-#> 9  left   17Networks_LH_VisCent_ExStr_5   lh_17Networks_LH_VisCent_ExStr_5
-#> 10 left   17Networks_LH_VisCent_ExStr_6   lh_17Networks_LH_VisCent_ExStr_6
+#> 1  left 17networks lh viscent striate 1 lh_17Networks_LH_VisCent_Striate_1
+#> 2  left 17networks lh viscent striate 2 lh_17Networks_LH_VisCent_Striate_2
+#> 3  left 17networks lh viscent striate 3 lh_17Networks_LH_VisCent_Striate_3
+#> 4  left 17networks lh viscent striate 4 lh_17Networks_LH_VisCent_Striate_4
+#> 5  left   17networks lh viscent exstr 1   lh_17Networks_LH_VisCent_ExStr_1
+#> 6  left   17networks lh viscent exstr 2   lh_17Networks_LH_VisCent_ExStr_2
+#> 7  left   17networks lh viscent exstr 3   lh_17Networks_LH_VisCent_ExStr_3
+#> 8  left   17networks lh viscent exstr 4   lh_17Networks_LH_VisCent_ExStr_4
+#> 9  left   17networks lh viscent exstr 5   lh_17Networks_LH_VisCent_ExStr_5
+#> 10 left   17networks lh viscent exstr 6   lh_17Networks_LH_VisCent_ExStr_6
+#>                            display
+#> 1  17Networks_LH_VisCent_Striate_1
+#> 2  17Networks_LH_VisCent_Striate_2
+#> 3  17Networks_LH_VisCent_Striate_3
+#> 4  17Networks_LH_VisCent_Striate_4
+#> 5    17Networks_LH_VisCent_ExStr_1
+#> 6    17Networks_LH_VisCent_ExStr_2
+#> 7    17Networks_LH_VisCent_ExStr_3
+#> 8    17Networks_LH_VisCent_ExStr_4
+#> 9    17Networks_LH_VisCent_ExStr_5
+#> 10   17Networks_LH_VisCent_ExStr_6
 #> ... with 690 more rows
 if (FALSE) plot(schaefer17_700()) # \dontrun{}
 ```

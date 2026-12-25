@@ -79,22 +79,33 @@ schaefer17_100()
 #> Type: cortical
 #> Regions: 100
 #> Hemispheres: left, right
-#> Views: inferior, lateral, superior, medial
+#> Views: inferior, lateral, medial, superior
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
 #>    hemi                           region                               label
-#> 1  left    17Networks_LH_VisCent_ExStr_1    lh_17Networks_LH_VisCent_ExStr_1
-#> 2  left    17Networks_LH_VisCent_ExStr_2    lh_17Networks_LH_VisCent_ExStr_2
-#> 3  left  17Networks_LH_VisCent_Striate_1  lh_17Networks_LH_VisCent_Striate_1
-#> 4  left    17Networks_LH_VisCent_ExStr_3    lh_17Networks_LH_VisCent_ExStr_3
-#> 5  left 17Networks_LH_VisPeri_ExStrInf_1 lh_17Networks_LH_VisPeri_ExStrInf_1
-#> 6  left  17Networks_LH_VisPeri_StriCal_1  lh_17Networks_LH_VisPeri_StriCal_1
-#> 7  left 17Networks_LH_VisPeri_ExStrSup_1 lh_17Networks_LH_VisPeri_ExStrSup_1
-#> 8  left          17Networks_LH_SomMotA_1          lh_17Networks_LH_SomMotA_1
-#> 9  left          17Networks_LH_SomMotA_2          lh_17Networks_LH_SomMotA_2
-#> 10 left      17Networks_LH_SomMotB_Aud_1      lh_17Networks_LH_SomMotB_Aud_1
+#> 1  left    17networks lh viscent exstr 1    lh_17Networks_LH_VisCent_ExStr_1
+#> 2  left    17networks lh viscent exstr 2    lh_17Networks_LH_VisCent_ExStr_2
+#> 3  left  17networks lh viscent striate 1  lh_17Networks_LH_VisCent_Striate_1
+#> 4  left    17networks lh viscent exstr 3    lh_17Networks_LH_VisCent_ExStr_3
+#> 5  left 17networks lh visperi exstrinf 1 lh_17Networks_LH_VisPeri_ExStrInf_1
+#> 6  left  17networks lh visperi strical 1  lh_17Networks_LH_VisPeri_StriCal_1
+#> 7  left 17networks lh visperi exstrsup 1 lh_17Networks_LH_VisPeri_ExStrSup_1
+#> 8  left          17networks lh sommota 1          lh_17Networks_LH_SomMotA_1
+#> 9  left          17networks lh sommota 2          lh_17Networks_LH_SomMotA_2
+#> 10 left      17networks lh sommotb aud 1      lh_17Networks_LH_SomMotB_Aud_1
+#>                             display
+#> 1     17Networks_LH_VisCent_ExStr_1
+#> 2     17Networks_LH_VisCent_ExStr_2
+#> 3   17Networks_LH_VisCent_Striate_1
+#> 4     17Networks_LH_VisCent_ExStr_3
+#> 5  17Networks_LH_VisPeri_ExStrInf_1
+#> 6   17Networks_LH_VisPeri_StriCal_1
+#> 7  17Networks_LH_VisPeri_ExStrSup_1
+#> 8           17Networks_LH_SomMotA_1
+#> 9           17Networks_LH_SomMotA_2
+#> 10      17Networks_LH_SomMotB_Aud_1
 #> ... with 90 more rows
 if (FALSE) plot(schaefer17_100()) # \dontrun{}
 ```
