@@ -10,9 +10,9 @@
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegSchaefer.png)](https://ggseg.r-universe.dev/ggsegSchaefer)
 <!-- badges: end -->
 
-This package contains the Schaefer cortical atlas for the ggseg
-ecosystem. Includes both the 7-network and 17-network parcellations at
-resolutions from 100 to 1000 parcels.
+This package contains the Schaefer cortical atlas for the ggsegverse.
+Includes both the 7-network and 17-network parcellations at resolutions
+from 100 to 1000 parcels.
 
 ## Installation
 
