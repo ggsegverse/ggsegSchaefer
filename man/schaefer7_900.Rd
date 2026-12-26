@@ -13,7 +13,7 @@ A \link[ggseg.formats:ggseg_atlas]{ggseg.formats::ggseg_atlas} object (cortical)
 Brain atlas for the Schaefer et al. (2018) local-global parcellation
 of the human cerebral cortex with 900 parcels aligned to 7 resting-state
 networks (Yeo et al., 2011).
-Contains both 2D polygon geometry for \code{\link[ggseg:ggbrain]{ggseg::geom_brain()}} and
+Contains both 2D polygon geometry for \code{\link[ggseg:geom_brain]{ggseg::geom_brain()}} and
 3D vertex indices for \code{\link[ggseg3d:ggseg3d]{ggseg3d::ggseg3d()}}.
 }
 \examples{
@@ -27,47 +27,47 @@ Human Cerebral Cortex from Intrinsic Functional Connectivity MRI."
 \doi{10.1093/cercor/bhx179}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{schaefer17_100}()},
-\code{\link{schaefer17_1000}()},
-\code{\link{schaefer17_200}()},
-\code{\link{schaefer17_300}()},
-\code{\link{schaefer17_400}()},
-\code{\link{schaefer17_500}()},
-\code{\link{schaefer17_600}()},
-\code{\link{schaefer17_700}()},
-\code{\link{schaefer17_800}()},
-\code{\link{schaefer17_900}()},
-\code{\link{schaefer7_100}()},
-\code{\link{schaefer7_1000}()},
-\code{\link{schaefer7_200}()},
-\code{\link{schaefer7_300}()},
-\code{\link{schaefer7_400}()},
-\code{\link{schaefer7_500}()},
-\code{\link{schaefer7_600}()},
-\code{\link{schaefer7_700}()},
-\code{\link{schaefer7_800}()}
+Other ggseg_atlases:
+\code{\link[=schaefer17_100]{schaefer17_100()}},
+\code{\link[=schaefer17_1000]{schaefer17_1000()}},
+\code{\link[=schaefer17_200]{schaefer17_200()}},
+\code{\link[=schaefer17_300]{schaefer17_300()}},
+\code{\link[=schaefer17_400]{schaefer17_400()}},
+\code{\link[=schaefer17_500]{schaefer17_500()}},
+\code{\link[=schaefer17_600]{schaefer17_600()}},
+\code{\link[=schaefer17_700]{schaefer17_700()}},
+\code{\link[=schaefer17_800]{schaefer17_800()}},
+\code{\link[=schaefer17_900]{schaefer17_900()}},
+\code{\link[=schaefer7_100]{schaefer7_100()}},
+\code{\link[=schaefer7_1000]{schaefer7_1000()}},
+\code{\link[=schaefer7_200]{schaefer7_200()}},
+\code{\link[=schaefer7_300]{schaefer7_300()}},
+\code{\link[=schaefer7_400]{schaefer7_400()}},
+\code{\link[=schaefer7_500]{schaefer7_500()}},
+\code{\link[=schaefer7_600]{schaefer7_600()}},
+\code{\link[=schaefer7_700]{schaefer7_700()}},
+\code{\link[=schaefer7_800]{schaefer7_800()}}
 
-Other cortical_atlases: 
-\code{\link{schaefer17_100}()},
-\code{\link{schaefer17_1000}()},
-\code{\link{schaefer17_200}()},
-\code{\link{schaefer17_300}()},
-\code{\link{schaefer17_400}()},
-\code{\link{schaefer17_500}()},
-\code{\link{schaefer17_600}()},
-\code{\link{schaefer17_700}()},
-\code{\link{schaefer17_800}()},
-\code{\link{schaefer17_900}()},
-\code{\link{schaefer7_100}()},
-\code{\link{schaefer7_1000}()},
-\code{\link{schaefer7_200}()},
-\code{\link{schaefer7_300}()},
-\code{\link{schaefer7_400}()},
-\code{\link{schaefer7_500}()},
-\code{\link{schaefer7_600}()},
-\code{\link{schaefer7_700}()},
-\code{\link{schaefer7_800}()}
+Other cortical_atlases:
+\code{\link[=schaefer17_100]{schaefer17_100()}},
+\code{\link[=schaefer17_1000]{schaefer17_1000()}},
+\code{\link[=schaefer17_200]{schaefer17_200()}},
+\code{\link[=schaefer17_300]{schaefer17_300()}},
+\code{\link[=schaefer17_400]{schaefer17_400()}},
+\code{\link[=schaefer17_500]{schaefer17_500()}},
+\code{\link[=schaefer17_600]{schaefer17_600()}},
+\code{\link[=schaefer17_700]{schaefer17_700()}},
+\code{\link[=schaefer17_800]{schaefer17_800()}},
+\code{\link[=schaefer17_900]{schaefer17_900()}},
+\code{\link[=schaefer7_100]{schaefer7_100()}},
+\code{\link[=schaefer7_1000]{schaefer7_1000()}},
+\code{\link[=schaefer7_200]{schaefer7_200()}},
+\code{\link[=schaefer7_300]{schaefer7_300()}},
+\code{\link[=schaefer7_400]{schaefer7_400()}},
+\code{\link[=schaefer7_500]{schaefer7_500()}},
+\code{\link[=schaefer7_600]{schaefer7_600()}},
+\code{\link[=schaefer7_700]{schaefer7_700()}},
+\code{\link[=schaefer7_800]{schaefer7_800()}}
 }
 \concept{cortical_atlases}
 \concept{ggseg_atlases}
