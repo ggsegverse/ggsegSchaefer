@@ -14,8 +14,12 @@ for (nm in atlases) {
 
   cat("Converting", nm, "...\n")
 
-  if (file.exists(path_2d)) load(path_2d)
-  if (file.exists(path_3d)) load(path_3d)
+  if (file.exists(path_2d)) {
+    load(path_2d)
+  }
+  if (file.exists(path_3d)) {
+    load(path_3d)
+  }
 
   result <- convert_legacy_brain_atlas(
     atlas_2d = if (exists(nm)) get(nm) else NULL,
@@ -27,9 +31,13 @@ for (nm in atlases) {
   brain_pals[[result$atlas]] <- result$palette
 
   save(list = nm, file = path_2d, compress = "xz")
-  if (file.exists(path_3d)) file.remove(path_3d)
+  if (file.exists(path_3d)) {
+    file.remove(path_3d)
+  }
 
-  if (exists(nm_3d)) rm(list = nm_3d)
+  if (exists(nm_3d)) {
+    rm(list = nm_3d)
+  }
   cat("  Done:", nrow(result$core), "regions\n")
 }
 

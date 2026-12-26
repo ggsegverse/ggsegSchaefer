@@ -39,8 +39,11 @@ local_subj <- here::here("data-raw", "subjects")
 setup_local_subjects_dir <- function(local_subj, fs_dir) {
   for (subj in c("fsaverage", "fsaverage5")) {
     for (subdir in c("surf", "label")) {
-      dir.create(file.path(local_subj, subj, subdir),
-                 recursive = TRUE, showWarnings = FALSE)
+      dir.create(
+        file.path(local_subj, subj, subdir),
+        recursive = TRUE,
+        showWarnings = FALSE
+      )
     }
     surf_files <- list.files(file.path(fs_dir, subj, "surf"), full.names = TRUE)
     for (sf in surf_files) {
@@ -63,18 +66,26 @@ for (net in networks) {
 
     src_files <- here::here(
       "data-raw",
-      c(paste0("lh.", annot_name, ".annot"),
-        paste0("rh.", annot_name, ".annot"))
+      c(
+        paste0("lh.", annot_name, ".annot"),
+        paste0("rh.", annot_name, ".annot")
+      )
     )
 
-    if (!all(file.exists(src_files))) next
+    if (!all(file.exists(src_files))) {
+      next
+    }
 
     file.copy(src_files, local_label, overwrite = FALSE)
 
     for (hemi in c("lh", "rh")) {
       out_file <- file.path(
-        resample_dir, paste0(hemi, ".", annot_name, ".annot"))
-      if (file.exists(out_file)) next
+        resample_dir,
+        paste0(hemi, ".", annot_name, ".annot")
+      )
+      if (file.exists(out_file)) {
+        next
+      }
       mri_surf2surf_rereg(
         subject = "fsaverage",
         annot = annot_name,
@@ -99,11 +110,15 @@ for (net in networks) {
 
     annot_files <- file.path(
       resample_dir,
-      c(paste0("lh.", annot_name, ".annot"),
-        paste0("rh.", annot_name, ".annot"))
+      c(
+        paste0("lh.", annot_name, ".annot"),
+        paste0("rh.", annot_name, ".annot")
+      )
     )
 
-    if (!all(file.exists(annot_files))) next
+    if (!all(file.exists(annot_files))) {
+      next
+    }
 
     atlas_raw <- create_cortical_from_annotation(
       input_annot = annot_files,

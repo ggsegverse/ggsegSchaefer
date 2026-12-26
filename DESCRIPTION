@@ -38,6 +38,6 @@ Remotes:
 URL: https://github.com/ggsegverse/ggsegSchaefer
 BugReports: https://github.com/ggsegverse/ggsegSchaefer/issues
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 Config/testthat/edition: 3
 Config/Needs/website: ggsegverse/ggseg.docs
+Config/roxygen2/version: 8.1.1
