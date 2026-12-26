@@ -1,3 +1,7 @@
+# ggsegSchaefer 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegSchaefer 3.0.0
 
 * All `schaefer7_*` and `schaefer17_*` parcellations are rebuilt with the
