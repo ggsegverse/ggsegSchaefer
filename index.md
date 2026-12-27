@@ -32,6 +32,7 @@ pak::pak("ggsegverse/ggsegSchaefer")
 ``` r
 
 library(ggseg)
+library(ggseg.formats)
 library(ggsegSchaefer)
 
 plot(schaefer7_400())
