@@ -35,7 +35,7 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegSchaefer
+URL: https://ggsegverse.github.io/ggsegSchaefer/, https://github.com/ggsegverse/ggsegSchaefer
 BugReports: https://github.com/ggsegverse/ggsegSchaefer/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
