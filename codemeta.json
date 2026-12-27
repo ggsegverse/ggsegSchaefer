@@ -4,6 +4,7 @@
   "identifier": "ggsegSchaefer",
   "description": "Schaefer cortical atlas for the 'ggseg' ecosystem. Provides unified 'ggseg_atlas' objects with both 2D polygon geometry and 3D vertex indices, for use with 'ggseg' and 'ggseg3d'. Includes 7-network and 17-network parcellations at resolutions from 100 to 1000 parcels.",
   "name": "ggsegSchaefer: Schaefer Atlas for the 'ggsegverse' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegSchaefer/",
   "codeRepository": "https://github.com/ggsegverse/ggsegSchaefer",
   "issueTracker": "https://github.com/ggsegverse/ggsegSchaefer/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -159,7 +160,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "9778.67KB",
+  "fileSize": "9778.761KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegSchaefer/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegSchaefer/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegSchaefer/actions/workflows/R-CMD-check.yaml"
