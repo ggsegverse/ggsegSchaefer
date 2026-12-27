@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegSchaefer/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegSchaefer/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegSchaefer.png)](https://ggseg.r-universe.dev/ggsegSchaefer)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegSchaefer.png)](https://ggsegverse.r-universe.dev/ggsegSchaefer)
 <!-- badges: end -->
 
 This package contains the Schaefer cortical atlas for the ggsegverse.
@@ -17,11 +17,11 @@ from 100 to 1000 parcels.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
