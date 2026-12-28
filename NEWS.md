@@ -1,3 +1,7 @@
+# ggsegSchaefer 3.0.2
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegSchaefer 3.0.1
 
 - The package describes itself as part of the ggsegverse
