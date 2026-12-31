@@ -1,6 +1,6 @@
 Package: ggsegSchaefer
 Title: Schaefer Atlas for the 'ggsegverse' Ecosystem
-Version: 3.0.2
+Version: 3.0.3
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -13,7 +13,7 @@ Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "monica.thieu@columbia.edu",
                     role = c("ctb"),
                     comment = c(ORCID = "0000-0002-6376-0467")))
-Description: Schaefer cortical atlas for the 'ggsegverse' ecosystem. Provides
+Description: Schaefer cortical atlas for the 'ggseg' ecosystem. Provides
     unified 'ggseg_atlas' objects with both 2D polygon geometry and 3D vertex
     indices, for use with 'ggseg' and 'ggseg3d'. Includes 7-network and
     17-network parcellations at resolutions from 100 to 1000 parcels.
