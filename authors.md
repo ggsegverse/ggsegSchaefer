@@ -17,13 +17,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegSchaefer/blob/main/DESCRIPTION)
 
 Mowinckel A, Vidal-Pineiro D (2026). *ggsegSchaefer: Schaefer Atlas for
-the 'ggsegverse' Ecosystem*. R package version 3.0.1,
+the 'ggsegverse' Ecosystem*. R package version 3.0.2,
 <https://ggsegverse.github.io/ggsegSchaefer/>.
 
     @Manual{,
       title = {ggsegSchaefer: Schaefer Atlas for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel and Didac Vidal-Pineiro},
       year = {2026},
-      note = {R package version 3.0.1},
+      note = {R package version 3.0.2},
       url = {https://ggsegverse.github.io/ggsegSchaefer/},
     }

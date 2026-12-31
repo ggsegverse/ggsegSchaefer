@@ -77,24 +77,24 @@ schaefer7_400()
 #> 
 #> ── schaefer7_400 ggseg atlas ───────────────────────────────────────────────────
 #> Type: cortical
-#> Regions: 400
+#> Regions: 241
 #> Hemispheres: left, right
 #> Views: inferior, lateral, medial, superior
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>    hemi              region                  label             display
-#> 1  left  7networks lh vis 1  lh_7Networks_LH_Vis_1  7Networks_LH_Vis_1
-#> 2  left  7networks lh vis 2  lh_7Networks_LH_Vis_2  7Networks_LH_Vis_2
-#> 3  left  7networks lh vis 3  lh_7Networks_LH_Vis_3  7Networks_LH_Vis_3
-#> 4  left  7networks lh vis 4  lh_7Networks_LH_Vis_4  7Networks_LH_Vis_4
-#> 5  left  7networks lh vis 5  lh_7Networks_LH_Vis_5  7Networks_LH_Vis_5
-#> 6  left  7networks lh vis 6  lh_7Networks_LH_Vis_6  7Networks_LH_Vis_6
-#> 7  left  7networks lh vis 7  lh_7Networks_LH_Vis_7  7Networks_LH_Vis_7
-#> 8  left  7networks lh vis 8  lh_7Networks_LH_Vis_8  7Networks_LH_Vis_8
-#> 9  left  7networks lh vis 9  lh_7Networks_LH_Vis_9  7Networks_LH_Vis_9
-#> 10 left 7networks lh vis 10 lh_7Networks_LH_Vis_10 7Networks_LH_Vis_10
+#>    hemi region                  label             display
+#> 1  left  vis 1  lh_7Networks_LH_Vis_1  7Networks LH Vis 1
+#> 2  left  vis 2  lh_7Networks_LH_Vis_2  7Networks LH Vis 2
+#> 3  left  vis 3  lh_7Networks_LH_Vis_3  7Networks LH Vis 3
+#> 4  left  vis 4  lh_7Networks_LH_Vis_4  7Networks LH Vis 4
+#> 5  left  vis 5  lh_7Networks_LH_Vis_5  7Networks LH Vis 5
+#> 6  left  vis 6  lh_7Networks_LH_Vis_6  7Networks LH Vis 6
+#> 7  left  vis 7  lh_7Networks_LH_Vis_7  7Networks LH Vis 7
+#> 8  left  vis 8  lh_7Networks_LH_Vis_8  7Networks LH Vis 8
+#> 9  left  vis 9  lh_7Networks_LH_Vis_9  7Networks LH Vis 9
+#> 10 left vis 10 lh_7Networks_LH_Vis_10 7Networks LH Vis 10
 #> ... with 390 more rows
 if (FALSE) plot(schaefer7_400()) # \dontrun{}
 ```
