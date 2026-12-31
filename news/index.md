@@ -1,5 +1,9 @@
 # Changelog
 
+## ggsegSchaefer 3.0.3
+
+- The package describes itself as part of the ggsegverse
+
 ## ggsegSchaefer 3.0.2
 
 - `region` drops the tokens that name no structure – a hemisphere left
